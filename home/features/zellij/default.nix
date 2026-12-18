@@ -196,5 +196,34 @@ in
             bind "Ctrl b" { SwitchToMode "Tmux"; }
         }
     }
+    terminal {
+    font "JetBrainsMono Nerd Font"
+    font_size 11
+    opacity 0.9
+    blur true
+    padding 2
+    theme {
+        foreground "#${base05}"
+        background "#${base00}"
+        cursor "#${base05}"
+        black "#${base00}"
+        red "#${base08}"
+        green "#${base0B}"
+        yellow "#${base0A}"
+        blue "#${base0D}"
+        magenta "#${base0E}"
+        cyan "#${base0C}"
+        white "#${base05}"
+        bright_black "#${base03}"
+        bright_red "#${base08}"
+        bright_green "#${base0B}"
+        bright_yellow "#${base0A}"
+        bright_blue "#${base0D}"
+        bright_magenta "#${base0E}"
+        bright_cyan "#${base0C}"
+        bright_white "#${base07}"
+    }
+    }
+
   '';
 }

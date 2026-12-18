@@ -189,11 +189,10 @@ in
         local mod = "SUPER"
 
         -- apps
-        hl.bind(mod .. " + A", hl.dsp.exec_cmd("ghostty"))
+        hl.bind(mod .. " + A", hl.dsp.exec_cmd("zellij terminal"))
         hl.bind(mod .. " + R", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
         hl.bind(mod .. " + O", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
         hl.bind(mod .. " + B", hl.dsp.exec_cmd("librewolf"))
-        hl.bind(mod .. " + P", hl.dsp.exec_cmd("hyprquickframe"))
 
         hl.bind(mod .. " + C", hl.dsp.window.close()) -- was killactive
 

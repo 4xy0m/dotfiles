@@ -277,6 +277,18 @@
           config.settings.formatterMode = "typstyle";
         };
         ty.enable = true;
+        metals = {
+          enable = true;
+          config.root_markers = [
+            "build.mill"
+            "build.sc"
+            "build.sbt"
+            "build.gradle"
+            "build.gradle.kts"
+            "pom.xml"
+            ".git"
+          ];
+        };
         rust_analyzer = {
           enable = true;
           settings = {
@@ -323,6 +335,7 @@
       zellij-nav.enable = true;
       flash.enable = true;
       nvim-surround.enable = true;
+      indent-blankline.enable = lib.mkForce false;
       noice = {
         enable = true;
         settings.lsp = {

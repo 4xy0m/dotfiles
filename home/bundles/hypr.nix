@@ -10,7 +10,6 @@
     nerd-fonts.jetbrains-mono
     lucide
     newcomputermodern
-    inputs.HyprQuickFrame.packages.${pkgs.system}.default
   ];
 
   home.pointerCursor = {

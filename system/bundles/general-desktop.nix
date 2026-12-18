@@ -1,10 +1,10 @@
-{ ... }:
+{ pkgs, ... }:
 {
   # myNixOS.sddm.enable = true;
   myNixOS.noctalia-greeter.enable = true;
   myNixOS.grub.enable = true;
-  myNixOS.docker.enable = true;
-  myNixOS.obs.enable = true;
+  myNixOS.podman.enable = true;
+  myNixOS.obs.enable = false;
   myNixOS.pipewire.enable = true;
   myNixOS.syncthing.enable = true;
   myNixOS.tailscale.enable = true;
@@ -14,7 +14,12 @@
   '';
 
   networking.firewall.enable = false;
-  networking.wireless.iwd.enable = true;
+  networking.networkmanager = {
+    enable = true;
+    plugins = with pkgs; [
+      networkmanager-openvpn
+    ];
+  };
   nix.settings = {
     accept-flake-config = true;
     experimental-features = [

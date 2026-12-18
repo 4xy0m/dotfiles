@@ -6,6 +6,7 @@
       font-size = 11;
 
       background-opacity = 0.9;
+      background-blur = true;
 
       background = "#${base00}";
       foreground = "#${base05}";

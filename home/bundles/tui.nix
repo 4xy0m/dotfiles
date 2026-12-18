@@ -1,5 +1,6 @@
 {
   pkgs,
+  inputs,
   ...
 }: {
   myHomeManager.spotify.enable = true;
@@ -11,6 +12,6 @@
   home.packages = with pkgs; [
     lazygit
     gh-dash
-    impala
+    inputs.wlctl.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 }

@@ -18,6 +18,7 @@
     grub2-themes.url = "github:vinceliuice/grub2-themes";
     nixvim.url = "github:nix-community/nixvim";
     nixvim.inputs.nixpkgs.follows = "nixpkgs";
+    wlctl.url = "github:aashish-thapa/wlctl";
     xdg-desktop-portal-termfilepickers.url = "github:guekka/xdg-desktop-portal-termfilepickers";
     nxchad = {
       url = "github:fmway/nxchad";
@@ -30,13 +31,7 @@
     };
     llm-agents.url = "github:numtide/llm-agents.nix";
     hyprland.url = "github:hyprwm/Hyprland";
-    HyprQuickFrame = {
-      url = "github:Ronin-CK/HyprQuickFrame";
-    };
-    noctalia = {
-      url = "github:noctalia-dev/noctalia/cachix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
     noctalia-greeter = {
       url = "github:noctalia-dev/noctalia-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
